@@ -1,0 +1,20 @@
+{
+  "name": "weasyprint",
+  "package": "weasyprint",
+  "version": "1.0.0",
+  "title": "مكتبة weasyprint — HTML إلى PDF للغة APL",
+  "description": "HTML إلى PDF. كلمات عربية للغة APL تلف حزمة weasyprint.",
+  "entry": "weasyprint_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "weasyprint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "weasyprint"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-weasyprint"
+}
